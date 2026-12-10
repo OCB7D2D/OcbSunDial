@@ -26,9 +26,10 @@ Big shout-out to Mumpfy for making the models for me!
 
 ## Changelog
 
-### Unreleased
+### Version 0.3.0
 
 - Update for 7 Days to Die V3.4 with updated block, recipe and text configs
+- Fix the mod name to match its folder
 
 ### Version 0.2.0
 
