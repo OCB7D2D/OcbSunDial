@@ -28,3 +28,15 @@
 *.gif binary
 *.png binary
 *.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.fbx binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.flac binary
+*.dll binary
+*.exe binary
+*.unity3d binary
+*.zip binary
