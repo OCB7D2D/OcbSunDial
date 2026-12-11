@@ -1,4 +1,4 @@
-# OCB Sun Dial Mod - 7 Days to Die (V2.1) Addon
+# OCB Sun Dial Mod - 7 Days to Die (V3.4) Addon
 
 Small Harmony (Non-EAC) Mod adding a working sun dial.
 
@@ -25,6 +25,10 @@ Only clone or download the repo if you know what you do!
 Big shout-out to Mumpfy for making the models for me!
 
 ## Changelog
+
+### Unreleased
+
+- Update for 7 Days to Die V3.4 with updated block, recipe and text configs
 
 ### Version 0.2.0
 

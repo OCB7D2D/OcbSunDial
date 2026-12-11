@@ -58,15 +58,23 @@ TagManager:
   - SB_TriggerVolume
   - SB_InfoVolume
   - SB_WallVolume
+  - LOD
+  - E_VehicleStrong
+  - E_BP_Temp
+  - AudioRigidBody
+  - ModMesh
+  - ModOn
+  - D_Accessory
+  - GroundProxy
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - CC RemotePlayer Physics
   - Water
   - UI
   - 
-  - 
+  - LightLocal
   - NoShadow
   - Background Image
   - HoldingItem
