@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <xml>
-	<Name value="OcbSunDials" />
+	<Name value="OcbSunDial" />
 	<DisplayName value="OCB Sun Dial" />
 	<Description value="Working Sun Dials to put on your wall." />
 	<Website value="https://github.com/OCB7D2D/OcbSunDial" />
